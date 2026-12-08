@@ -1,8 +1,8 @@
 class Fftui < Formula
   desc "Terminal UI for tracking Future Forex arbitrage cycle returns"
   homepage "https://github.com/wolffshots/fftui"
-  url "https://github.com/wolffshots/fftui/archive/refs/tags/v0.16.5.tar.gz"
-  sha256 "c84b6c446db90ef1ada4f1a285b93fb642c1d65e97e1a1bb47bccb217cc88030"
+  url "https://github.com/wolffshots/fftui/archive/refs/tags/v0.17.0.tar.gz"
+  sha256 "be0804ee4c755f98fd6b5f03223caeeab6f8298866bcc2ac4dc3e78a18828418"
   license "MIT"
   head "https://github.com/wolffshots/fftui.git", branch: "main"
 
